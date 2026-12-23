@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10초컷 · 10s Cut</title>
+<meta name="description" content="10초컷 개인정보 처리방침과 도움말. Privacy policy and help for 10s Cut.">
+<style>
+:root { color-scheme: light dark; --ink: #1c1c1e; --soft: #6b6b70; --line: #e3e3e6; --page: #fff; --link: #0a62d0; }
+@media (prefers-color-scheme: dark) { :root { --ink: #f2f2f4; --soft: #a0a0a6; --line: #333336; --page: #121214; --link: #6cb0ff; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Noto Sans KR", sans-serif; word-break: keep-all; overflow-wrap: break-word; }
+main { max-width: 680px; margin: 0 auto; padding: 28px 22px 80px; }
+nav { display: flex; gap: 18px; font-size: 15px; }
+nav a[aria-current] { color: var(--ink); font-weight: 600; text-decoration: none; }
+h1 { font-size: 30px; line-height: 1.25; margin: 34px 0 6px; }
+h2 { font-size: 24px; line-height: 1.3; margin: 56px 0 6px; padding-top: 36px; border-top: 1px solid var(--line); }
+h3 { font-size: 18px; margin: 30px 0 4px; }
+p, ul { margin: 8px 0; }
+ul { padding-left: 1.2em; }
+li { margin: 6px 0; }
+.date { color: var(--soft); font-size: 15px; }
+.lead { font-size: 19px; }
+a { color: var(--link); }
+.one [lang]:not(.on):not(html) { display: none; }
+</style>
+<script>
+// Shows one language. Without JavaScript both are on the page, one after the other.
+(function () {
+  var asked = new URLSearchParams(location.search).get("lang");
+  var mine = asked || (/^ko/i.test(navigator.language || "") ? "ko" : "en");
+  if (mine !== "ko") mine = "en";
+  document.documentElement.lang = mine;
+  document.documentElement.className = "one";
+  addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("section").forEach(function (s) { if (s.lang === mine) s.className = "on"; });
+    document.querySelectorAll("nav a").forEach(function (a) { if (a.hreflang === mine) a.setAttribute("aria-current", "true"); });
+    // #privacy and #support lead to the language that is shown.
+    document.querySelectorAll("[data-at]").forEach(function (h) { if (h.closest("section").lang === mine) h.id = h.dataset.at; else h.removeAttribute("id"); });
+    var there = location.hash && document.getElementById(location.hash.slice(1));
+    if (there) there.scrollIntoView();
+  });
+})();
+</script>
+</head>
+<body>
+<main>
+<nav><a href="?lang=ko" hreflang="ko">한국어</a><a href="?lang=en" hreflang="en">English</a></nav>
+
+<section lang="ko">
+<h1 id="privacy" data-at="privacy">10초컷 개인정보 처리방침</h1>
+<p class="date">시행일 2026년 12월 23일</p>
+<p class="lead">10초컷은 개인정보를 수집하지 않아요. 계정, 광고, 사용 분석 도구가 없고, 앱이 영상이나 기록을 인터넷으로 보내지 않아요.</p>
+
+<h3>카메라</h3>
+<p>촬영을 시작하면 일정 간격으로 한 장면씩 찍어 iPhone 안에 저장하고, 끝내면 그 장면들로 10초 영상을 만들어요. 영상을 만들고 나면 낱장은 지워요. 마이크는 쓰지 않고 소리도 녹음하지 않아요.</p>
+
+<h3>사진 앱</h3>
+<p>사진 앱에서는 직접 고른 영상만 볼 수 있어요. 완성한 영상과 사진은 ‘저장’을 눌렀을 때만 사진 앱에 추가해요.</p>
+
+<h3>얼굴 가리기</h3>
+<ul>
+<li>얼굴 찾기는 직접 켜고 동의했을 때만 iPhone 안에서 실행돼요.</li>
+<li>영상에서 얼굴이 있는 자리를 찾고, 같은 사람으로 보이는 얼굴끼리 묶어요. 그 사람이 누구인지는 알아내지 않고, 신원 확인, 광고, 추적에 쓰지 않아요.</li>
+<li>얼굴끼리 비교할 때 쓰는 값은 화면이 열려 있는 동안 메모리에만 있고 저장하지 않아요.</li>
+<li>저장하는 것은 가리기로 한 자리와 장면 번호뿐이에요. 나중에 고칠 수 있게 가리기 전 영상과 함께 iPhone 안에 두고, 기록을 지우면 모두 지워져요. 보내거나 저장하는 영상에는 가린 모습만 들어가요.</li>
+<li>얼굴에 관한 정보는 저희에게도, 다른 누구에게도 보내지 않아요.</li>
+</ul>
+
+<h3>iPhone에 남는 기록</h3>
+<p>완성한 영상, 날짜와 시간, 고른 활동, 멈춘 시각과 이유(쉬는 시간, 다른 앱 사용, 화면 잠금, 통화), 직접 쓴 문구, 앱 설정이 iPhone 안에 저장돼요. 통화는 하고 있는지만 확인하고, 상대와 내용은 앱이 알 수 없어요. 세로와 가로를 구분하려고 기기의 방향도 확인하지만 기록으로 남기는 것은 영상의 방향뿐이에요.</p>
+
+<h3>보내기와 백업</h3>
+<p>영상이나 사진은 직접 보내거나 저장할 때만 앱 밖으로 나가요. 보낸 뒤에는 받은 앱이나 서비스의 방침을 따라요. iPhone 백업을 켜 두었다면 완성한 영상과 기록이 그 백업에 포함될 수 있어요. 백업은 Apple과 사용자가 관리하고 저희는 볼 수 없어요.</p>
+
+<h3>지우기</h3>
+<p>앱의 기록 화면에서 기록을 지우면 영상과 기록이 함께 지워져요. 앱을 삭제하면 앱 안의 모든 것이 지워져요. 사진 앱에 저장했거나 다른 사람에게 보낸 파일은 그곳에서 따로 지워야 해요.</p>
+
+<h3>Apple이 제공하는 통계</h3>
+<p>iPhone 설정에서 개발자와 분석 공유를 허용했다면 Apple이 다운로드 수나 오류 보고 같은 정보를 저희에게 보여 줄 수 있어요. 이 정보는 Apple이 자체 방침에 따라 모으고, 누구인지 알 수 있는 내용은 저희에게 오지 않아요.</p>
+
+<h3>이메일로 문의할 때</h3>
+<p>이메일을 보내면 메일 주소와 적어 주신 내용을 답장하는 데만 써요. 지워 달라고 하시면 지워요.</p>
+
+<h3>어린이</h3>
+<p>나이와 관계없이 누구의 개인정보도 수집하지 않아요.</p>
+
+<h3>방침이 바뀌면</h3>
+<p>이 페이지의 내용과 시행일을 함께 고쳐요.</p>
+
+<h3>책임자와 연락처</h3>
+<p>YUJI LABS Corp.<br><a href="mailto:chelsea1988@daum.net">chelsea1988@daum.net</a></p>
+
+<h2 id="support" data-at="support">도움말과 문의</h2>
+<h3>어떻게 찍나요?</h3>
+<p>폰을 세워 두고 촬영을 시작한 뒤 할 일을 하세요. 10초 이상 찍고 끝내면 영상이 만들어져요. 이미 찍어 둔 영상을 사진 앱에서 골라 만들 수도 있어요.</p>
+<h3>찍는 동안 다른 앱을 써도 되나요?</h3>
+<p>iPhone은 다른 앱을 쓰거나 화면을 잠그면 카메라를 멈춰요. 돌아오면 이어서 찍어요.</p>
+<h3>영상에 아무 표시도 없으면 좋겠어요</h3>
+<p>결과 화면에서 ‘표시 없음’을 고르세요. 찍은 영상만 나오고, 다음 촬영에도 그대로 적용돼요.</p>
+<h3>가리지 못한 얼굴이 있어요</h3>
+<p>얼굴 찾기가 놓치는 얼굴이 있을 수 있어요. ‘직접 가리기’로 자리를 정해 가리고, 보내기 전에 영상을 확인해 주세요.</p>
+<h3>카메라가 켜지지 않아요</h3>
+<p>설정 → 개인정보 보호 및 보안 → 카메라에서 10초컷을 허용해 주세요.</p>
+<h3>문의</h3>
+<p><a href="mailto:chelsea1988@daum.net?subject=10%EC%B4%88%EC%BB%B7">chelsea1988@daum.net</a>으로 보내 주세요. iPhone 모델과 앱 버전을 함께 적어 주시면 도움이 돼요. 버전은 앱의 ‘앱 정보’ 화면에 있어요.</p>
+</section>
+
+<section lang="en">
+<h1 data-at="privacy">Privacy policy for 10s Cut</h1>
+<p class="date">Effective December 23, 2026</p>
+<p class="lead">10s Cut collects no personal information. It has no accounts, no ads and no analytics, and the app doesn't send your videos or records over the internet.</p>
+
+<h3>Camera</h3>
+<p>Once you start filming, the app takes a frame every so often and keeps it on your iPhone. When you finish, it turns those frames into a 10-second video and deletes the separate frames. The microphone is not used and no sound is recorded.</p>
+
+<h3>Photos</h3>
+<p>The app only sees the videos you pick from Photos. It adds finished videos and pictures to Photos only when you tap Save.</p>
+
+<h3>Hiding faces</h3>
+<ul>
+<li>Looking for faces runs on your iPhone, and only after you turn it on and agree.</li>
+<li>The app finds where faces are in a video and groups the ones that look like the same person. It doesn't work out who anybody is, and this is never used for identification, advertising or tracking.</li>
+<li>The values used to compare faces stay in memory while the screen is open and are never saved.</li>
+<li>Only the places you chose to hide and their frame numbers are saved. They stay on your iPhone with the video as it was filmed, so you can change them later, and all of it is deleted when you delete the record. The video you send or save has the places hidden.</li>
+<li>Nothing about faces is sent to us or to anybody else.</li>
+</ul>
+
+<h3>What is kept on your iPhone</h3>
+<p>Your finished videos, dates and times, the activity you picked, when and why filming stopped (a break, another app, a locked screen or a call), lines you wrote yourself, and the app's settings are saved on your iPhone. For calls, the app only checks whether one is going on. It can't see who it is with or what is said. The app also checks which way the phone is held, and keeps only whether the video is upright or on its side.</p>
+
+<h3>Sending and backups</h3>
+<p>Videos and pictures leave the app only when you send or save them yourself. After that, the policy of the app or service that receives them applies. If you back up your iPhone, finished videos and records may be part of that backup. The backup is managed by you and Apple, and we can't see it.</p>
+
+<h3>Deleting</h3>
+<p>Deleting a record in the app deletes its video and details. Deleting the app deletes everything in it. Files you saved to Photos or sent to somebody have to be deleted there.</p>
+
+<h3>Statistics from Apple</h3>
+<p>If you allow sharing with developers in your iPhone's settings, Apple may show us things like download counts and crash reports. Apple collects these under its own policy, and nothing that tells us who you are is passed on.</p>
+
+<h3>When you email us</h3>
+<p>We use your address and what you wrote only to reply. Ask us and we'll delete it.</p>
+
+<h3>Children</h3>
+<p>We collect no personal information from anyone, whatever their age.</p>
+
+<h3>Changes</h3>
+<p>If this policy changes, we'll update this page and the date at the top.</p>
+
+<h3>Who we are</h3>
+<p>YUJI LABS Corp.<br><a href="mailto:chelsea1988@daum.net">chelsea1988@daum.net</a></p>
+
+<h2 data-at="support">Help and contact</h2>
+<h3>How do I film?</h3>
+<p>Prop up your phone, start filming and get on with what you're doing. Film for at least 10 seconds, finish, and your video is made. You can also pick a video you already have in Photos.</p>
+<h3>Can I use other apps while filming?</h3>
+<p>iPhone stops the camera when you open another app or lock the screen. Filming goes on when you come back.</p>
+<h3>I want nothing written on the video</h3>
+<p>Choose “No marks” on the result screen. You get only what you filmed, and the choice stays for the next time.</p>
+<h3>A face wasn't hidden</h3>
+<p>The app can miss faces. Use “Cover by hand” to choose a place to hide, and check the video before you send it.</p>
+<h3>The camera doesn't open</h3>
+<p>Allow 10s Cut in Settings → Privacy &amp; Security → Camera.</p>
+<h3>Contact</h3>
+<p>Write to <a href="mailto:chelsea1988@daum.net?subject=10s%20Cut">chelsea1988@daum.net</a>. It helps to include your iPhone model and the app version, which is under “About this app”.</p>
+</section>
+</main>
+</body>
+</html>
